@@ -1,0 +1,10 @@
+pyproject.toml
+src/datacraft/__init__.py
+src/datacraft.egg-info/PKG-INFO
+src/datacraft.egg-info/SOURCES.txt
+src/datacraft.egg-info/dependency_links.txt
+src/datacraft.egg-info/requires.txt
+src/datacraft.egg-info/top_level.txt
+src/datacraft/core/__init__.py
+src/datacraft/core/loader.py
+tests/test_loader.py
