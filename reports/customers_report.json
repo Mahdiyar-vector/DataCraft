@@ -1,7 +1,8 @@
 {
     "project": "DataCraft",
-    "input_file": "data/samples/customers.csv",
-    "output_file": "output/customers_cleaned.csv",
+    "version": "1.0.0",
+    "input_file": "D:\\learn AI\\Data Craft\\data\\samples\\customers.csv",
+    "output_file": "D:\\learn AI\\Data Craft\\output\\customers_cleaned.csv",
     "dataset_profile": {
         "overview": {
             "total_rows": 5,
@@ -162,7 +163,7 @@
     },
     "export_report": {
         "operation": "save_dataset",
-        "file_path": "output\\customers_cleaned.csv",
+        "file_path": "D:\\learn AI\\Data Craft\\output\\customers_cleaned.csv",
         "format": "csv",
         "rows_saved": 4,
         "columns_saved": 3

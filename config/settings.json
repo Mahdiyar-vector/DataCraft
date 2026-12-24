@@ -1,0 +1,44 @@
+{
+    "project": {
+        "name": "DataCraft",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "input_file": "data/samples/customers.csv",
+        "output_file": "output/customers_cleaned.csv",
+        "report_file": "reports/customers_report.json",
+        "log_file": "logs/datacraft.log"
+    },
+    "logging": {
+        "level": "INFO"
+    },
+    "cleaning": {
+        "trim_strings": true,
+        "remove_duplicate_rows": true,
+        "missing_strategy": "drop"
+    },
+    "validation": {
+        "required_columns": [
+            "name",
+            "email",
+            "age"
+        ],
+        "columns": {
+            "name": {
+                "not_null": true,
+                "type": "string"
+            },
+            "email": {
+                "not_null": true,
+                "unique": true,
+                "format": "email"
+            },
+            "age": {
+                "not_null": true,
+                "type": "integer",
+                "min": 0,
+                "max": 120
+            }
+        }
+    }
+}
