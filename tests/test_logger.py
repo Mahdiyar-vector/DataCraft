@@ -220,3 +220,27 @@ def test_logger_rejects_invalid_backup_count():
             name="invalid_backup_count_test",
             backup_count=-1
         )
+
+
+def test_logger_rejects_boolean_max_bytes():
+    with pytest.raises(ValueError):
+        setup_logger(
+            name="boolean_max_bytes_test",
+            max_bytes=True
+        )
+
+
+def test_logger_rejects_float_backup_count():
+    with pytest.raises(ValueError):
+        setup_logger(
+            name="float_backup_count_test",
+            backup_count=2.5
+        )
+
+
+def test_logger_rejects_string_level():
+    with pytest.raises(TypeError):
+        setup_logger(
+            name="string_level_test",
+            level="DEBUG"
+        )
