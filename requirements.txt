@@ -2,3 +2,4 @@ pandas
 numpy
 openpyxl
 pytest
+streamlit>=1.69,<2.0
