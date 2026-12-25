@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: datacraft
-Version: 0.1.0
-Summary: A local data quality and cleaning application
-Requires-Python: >=3.10
-Requires-Dist: pandas
-Requires-Dist: numpy
-Requires-Dist: openpyxl
